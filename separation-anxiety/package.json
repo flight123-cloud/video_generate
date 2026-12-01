@@ -1,0 +1,23 @@
+{
+  "name": "separation-anxiety-video",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "voice": "python3 voiceover/generate.py",
+    "music": "python3 music/compose.py public/music.wav",
+    "fonts": "python3 scripts/update-fonts.py",
+    "render": "remotion render src/index.ts GentleGoodbye output/video.mp4",
+    "build": "npm run voice && npm run music && npm run fonts && npm run render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548",
+    "typescript": "^7.0.2"
+  }
+}
